@@ -1,0 +1,196 @@
+I (38688) WifiStation: No AP found, next scan in 40 seconds
+I (41288) SystemInfo: free sram: 201543 minimal sram: 199411
+I (51288) SystemInfo: free sram: 201543 minimal sram: 199411
+I (61288) SystemInfo: free sram: 201543 minimal sram: 199411
+W (61418) WifiBoard: WiFi connection timeout, entering config mode
+I (61418) WifiManager: Stopping station
+I (61418) WifiStation: Stopping WiFi station
+I (61418) wifi:flush txq
+I (61418) wifi:stop sw txq
+I (61418) wifi:lmac stop hw txq
+I (61428) WifiManager: Station stopped
+W (61428) WifiBoard: WiFi disconnected
+I (61428) StateMachine: State: starting -> wifi_configuring
+I (61438) WifiManager: Starting config AP
+I (61438) DnsServer: Starting DNS server
+I (61448) wifi:Set ps type: 0, coexist: 0
+
+I (61448) wifi:mode : sta (3c:dc:75:60:7b:4c) + softAP (3c:dc:75:60:7b:4d)
+I (61458) wifi:enable tsf
+I (61458) wifi:Total power save buffer number: 16
+I (61458) wifi:Init max length of beacon: 752/752
+I (61468) wifi:Init max length of beacon: 752/752
+I (61468) WifiConfigurationAp: Access Point started with SSID Xiaozhi-7B4D
+I (61478) WifiConfigurationAp: Web server started
+I (61478) WifiBoard: WiFi config mode entered
+I (61488) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1
+W (61488) Application: Alert [gear] 配网模式: 手机连接热点 Xiaozhi-7B4D，浏览器访问 http://192.168.4.1
+W (61508) Display: SetStatus: 配网模式
+W (61508) Display: SetEmotion: gear
+W (61508) Display: Role:system
+W (61518) Display:      手机连接热点 Xiaozhi-7B4D，浏览器访问 http://192.168.4.1
+I (61518) AudioCodec: Set output enable to true
+I (61528) AudioService: Resampling audio from 16000 to 24000
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x28 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x548
+load:0x403c8700,len:0xc3c
+load:0x403cb700,len:0x2d9c
+entry 0x403c8908
+I (34) octal_psram: vendor id    : 0x0d (AP)
+I (34) octal_psram: dev id       : 0x02 (generation 3)
+I (34) octal_psram: density      : 0x03 (64 Mbit)
+I (36) octal_psram: good-die     : 0x01 (Pass)
+I (40) octal_psram: Latency      : 0x01 (Fixed)
+I (44) octal_psram: VCC          : 0x01 (3V)
+I (48) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (53) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (58) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (62) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (67) octal_psram: DriveStrength: 0x00 (1/1)
+I (71) MSPI Timing: Enter psram timing tuning
+I (76) esp_psram: Found 8MB PSRAM device
+I (79) esp_psram: Speed: 80MHz
+I (82) cpu_start: Multicore app
+I (96) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (96) cpu_start: Pro cpu start user code
+I (97) cpu_start: cpu freq: 240000000 Hz
+I (98) app_init: Application information:
+I (102) app_init: Project name:     xiaozhi
+I (106) app_init: App version:      2.2.6
+I (109) app_init: Compile time:     Jun  1 2026 13:34:24
+I (115) app_init: ELF file SHA256:  a6a09c7a7...
+I (119) app_init: ESP-IDF:          v5.5.4
+I (123) efuse_init: Min chip rev:     v0.0
+I (127) efuse_init: Max chip rev:     v0.99
+I (131) efuse_init: Chip rev:         v0.2
+I (134) heap_init: Initializing. RAM available for dynamic allocation:
+I (141) heap_init: At 3FCAA708 len 0003F008 (252 KiB): RAM
+I (146) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (151) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (156) heap_init: At 600FE000 len 00001FD8 (7 KiB): RTCRAM
+I (162) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (169) spi_flash: detected chip: generic
+I (172) spi_flash: flash io: qio
+I (175) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (181) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (188) main_task: Started on CPU0
+I (218) esp_psram: Reserving pool of 96K of internal memory for DMA/internal allocations
+I (218) main_task: Calling app_main()
+I (228) Board: UUID=faea034a-7826-44c1-91c9-20cf2de998ee SKU=bread-compact-wifi
+I (228) button: IoT Button Version: 4.1.6
+I (228) MCP: Add tool: self.lamp.get_state
+I (228) MCP: Add tool: self.lamp.turn_on
+I (238) MCP: Add tool: self.lamp.turn_off
+I (238) CompactWifiBoard: SHT30 test start
+I (1268) CompactWifiBoard: SHT30 temperature: 25.61 C, humidity: 51.82 %
+I (1268) CompactWifiBoard: SHT30 test OK: 25.61 C, 51.82 %
+I (1268) MCP: Add tool: self.sht30.get_env
+I (1268) StateMachine: State: unknown -> starting
+W (1268) Display: Role:system
+W (1278) Display:      bread-compact-wifi/2.2.6
+I (1278) NoAudioCodec: Simplex channels created
+I (1288) AudioCodec: Audio codec started
+I (1288) MCP: Add tool: self.get_device_status
+I (1288) MCP: Add tool: self.audio_speaker.set_volume
+I (1298) MCP: Add tool: self.get_system_info [user]
+I (1298) MCP: Add tool: self.reboot [user]
+I (1308) MCP: Add tool: self.upgrade_firmware [user]
+I (1308) MCP: Add tool: self.assets.set_download_url [user]
+I (1318) WifiManager: Initializing...
+I (1318) pp: pp rom version: e7ae62f
+I (1318) net80211: net80211 rom version: e7ae62f
+I (1338) wifi:wifi driver task: 3fcd6e04, prio:23, stack:6144, core=0
+I (1338) wifi:wifi firmware version: 0947e8b
+I (1338) wifi:wifi certification version: v7.0
+I (1338) wifi:config NVS flash: disabled
+I (1348) wifi:config nano formatting: enabled
+I (1348) wifi:Init data frame dynamic rx buffer num: 6
+I (1348) wifi:Init dynamic rx mgmt buffer num: 5
+I (1358) wifi:Init management short buffer num: 32
+I (1358) wifi:Init dynamic tx buffer num: 32
+I (1368) wifi:Init static tx FG buffer num: 2
+I (1368) wifi:Init static rx buffer size: 1600
+I (1378) wifi:Init static rx buffer num: 3
+I (1378) wifi:Init dynamic rx buffer num: 6
+I (1378) wifi_init: rx ba win: 3
+I (1388) wifi_init: accept mbox: 6
+I (1388) wifi_init: tcpip mbox: 16
+I (1388) wifi_init: udp mbox: 6
+I (1398) wifi_init: tcp mbox: 6
+I (1398) wifi_init: tcp tx win: 5760
+I (1398) wifi_init: tcp rx win: 5760
+I (1408) wifi_init: tcp mss: 1440
+I (1408) WifiManager: Initialized
+I (1408) WifiBoard: Starting WiFi connection attempt
+I (1418) WifiManager: Starting station
+I (1418) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10
+I (1478) wifi:mode : sta (3c:dc:75:60:7b:4c)
+I (1478) wifi:enable tsf
+I (1488) WifiBoard: WiFi scanning
+W (1488) Display: ShowNotification: 扫描 Wi-Fi...
+I (3888) WifiStation: Found AP: 小米13, BSSID: aa:0d:48:ad:f1:45, RSSI: -39, Channel: 1, Authmode: 7
+I (3888) WifiBoard: WiFi connecting to 小米13
+W (3888) Display: ShowNotification: 连接 小米13...
+W (3898) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+I (3908) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+I (3908) wifi:state: init -> auth (0xb0)
+I (4458) wifi:state: auth -> assoc (0x0)
+I (4488) wifi:state: assoc -> run (0x10)
+I (4518) wifi:connected with 小米13, aid = 2, channel 1, BW20, bssid = aa:0d:48:ad:f1:45
+I (4518) wifi:security: WPA3-SAE H2E, phy: bgn, rssi: -31, cipher(pairwise:0x3, group:0x3), pmf:1
+I (4528) wifi:pm start, type: 1
+
+I (4528) wifi:dp: 1, bi: 102400, li: 10, scale listen interval from 1024000 us to 1024000 us
+I (4538) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (4568) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+I (4578) wifi:<ba-add>idx:0 (ifx:0, aa:0d:48:ad:f1:45), tid:0, ssn:1, winSize:64
+I (5608) esp_netif_handlers: sta ip: 10.105.192.180, mask: 255.255.255.0, gw: 10.105.192.35
+I (5608) WifiStation: Got IP: 10.105.192.180
+I (5608) WifiBoard: Connected to WiFi: 小米13
+W (5608) Display: ShowNotification: 已连接 小米13
+I (5618) Application: Network connected
+I (5618) StateMachine: State: starting -> activating
+I (5618) Assets: The storage free size is 22464 KB
+I (5628) Assets: The partition size is 8192 KB
+I (5658) Assets: The checksum calculation time is 30 ms
+create static modelsI (5658) MODEL_LOADER: Successfully load srmodels
+I (5658) Assets: Refreshing display theme...
+W (5668) Display: Role:system
+W (5668) Display:
+W (5668) Display: SetEmotion: microchip_ai
+W (5678) Display: SetStatus: 检查新版本...
+I (5678) Ota: Current version: 2.2.6
+I (5998) esp-x509-crt-bundle: Certificate validated
+I (6558) HttpClient: Established new connection to api.tenclass.net:443
+I (6988) HttpClient: HTTP connection closed
+I (6998) Ota: Current is the latest version
+I (6998) Ota: Running partition: ota_0
+W (6998) Display: SetStatus: 登录服务器...
+I (6998) MQTT: Connecting to endpoint mqtt.xiaozhi.me
+I (7578) esp-x509-crt-bundle: Certificate validated
+I (8318) MQTT: Connected to endpoint
+I (8318) Application: Activation done
+I (8318) SystemInfo: free sram: 174555 minimal sram: 168759
+I (8318) StateMachine: State: activating -> idle
+W (8318) Display: ShowNotification: 版本 2.2.6
+W (8328) Display: Role:system
+W (8328) Display:
+I (8328) WifiStation: Setting WiFi power save level: LOW_POWER (MAX_MODEM)
+I (8338) wifi:Set ps type: 2, coexist: 0
+
+W (8348) Display: SetStatus: 待命
+W (8348) Display: SetEmotion: neutral
+I (8348) AfeWakeWord: Model 0: wn9_nihaoxiaozhi_tts
+I (8358) AFE_CONFIG: Set WakeNet Model: wn9_nihaoxiaozhi_tts
+MC Quantized wakenet9: wakenet9l_tts1h8_你好小智_3_0.631_0.635, tigger:v4, mode:0, p:0, (Dec 16 2025 14:45:55)
+I (8398) AFE: AFE Version: (1MIC_V251128)
+I (8398) AFE: Input PCM Config: total 1 channels(1 microphone, 0 playback), sample rate:16000
+I (8408) AFE: AFE Pipeline: [input] ->  -> |VAD(WebRTC)| -> |WakeNet(wn9_nihaoxiaozhi_tts,)| -> [output]
+I (8418) AfeWakeWord: Audio detection task started, feed size: 512 fetch size: 512
+I (8418) AudioCodec: Set output enable to true
+I (8428) AudioCodec: Set input enable to true
+I (8428) AudioService: Resampling audio from 16000 to 24000
